@@ -1,0 +1,61 @@
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite databases and database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+
+# SQLite temporary files
+*.sqlite-*
+*.sqlite-shm
+*.sqlite-wal

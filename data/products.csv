@@ -1,0 +1,18 @@
+product_id,name,brand,category,price,battery_hours,noise_cancellation,microphone_quality,comfort,rating,microphone_noise_cancellation
+P001,Bose QuietComfort,Bose,headphones,199,24,5,5,5,4.7,
+P002,Sony WH-CH720N,Sony,headphones,148,35,4,4,4,4.5,
+P003,JBL Tune 770NC,JBL,headphones,99,70,4,3,4,4.3,
+P004,Anker Soundcore Q45,Anker,headphones,109,50,5,4,4,4.4,
+P005,Jabra Evolve2 65,Jabra,headphones,189,37,3,5,5,4.6,
+P007,ApexBook 14,Apex,laptops,799,10,,4,4,4.4,4
+P008,TechPro 15,TechPro,laptops,999,12,,5,5,4.6,5
+P009,LiteBook Air,LiteTech,laptops,649,14,,3,4,4.3,3
+P010,PowerBook X,PowerTech,laptops,1199,9,,5,4,4.7,4
+P011,Nova X1,Nova,smartphones,499,18,,4,5,4.4,
+P012,PixelMax 8,PixelMax,smartphones,699,20,,5,4,4.6,
+P013,GalaxyLite S,GalaxyLite,smartphones,399,16,,4,4,4.3,
+P014,UltraPhone Pro,UltraTech,smartphones,899,22,,5,5,4.7,
+P015,FitWatch Active,FitTech,smartwatches,149,120,,3,5,4.3,
+P016,TimePro S,TimePro,smartwatches,199,168,,4,4,4.5,
+P017,HealthWatch Lite,HealthTech,smartwatches,99,96,,4,5,4.2,
+P018,SmartTime Ultra,SmartTech,smartwatches,249,240,,5,4,4.6,
