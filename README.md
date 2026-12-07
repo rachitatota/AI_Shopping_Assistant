@@ -962,3 +962,5 @@ The project demonstrates practical applications of:
 - Human-in-the-loop AI
 
 **The goal is to build an AI shopping assistant that does more than find products: it understands user preferences, explains its recommendations, remembers context, and gives users control over the final decision.**
+#   A I _ S h o p p i n g _ A s s i s t a n t  
+ 
